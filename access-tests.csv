@@ -1,0 +1,7 @@
+ID,Scenario,Expected allowed action,Expected denied action,Evidence,Status
+IAM-01,Developer joins at effective time,Edit assigned repository,Read production secrets,Group export and authorization results,Proposed
+IAM-02,Developer moves to release management,Approve independently reviewed release after old rights removed,Modify submitted build,Before and after permissions plus manager approval,Proposed
+IAM-03,Analyst switches units,Query new unit view,Read prior unit restricted data,Application access review,Proposed
+IAM-04,Departure takes effect,None,Reuse existing session or local login,Session revocation and application readback,Proposed
+IAM-05,Connector fails during transfer,Owner can track unresolved ticket,Activate conflicting approval role,Ticket ID and actual repository permissions,Proposed
+IAM-06,HR record has conflicting IDs,HR can correct record,Provision any new permission,Exception queue entry,Proposed
